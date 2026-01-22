@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Vocabulary Cards</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+        .card {
+            width: 300px;
+            height: 150px;
+            perspective: 1000px;
+        }
+        .card-inner {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            transform-style: preserve-3d;
+            transition: transform 0.6s;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .card.is-flipped .card-inner {
+            transform: rotateY(180deg);
+        }
+        .card-front, .card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.1em;
+            text-align: center;
+            padding: 15px;
+            box-sizing: border-box;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+        .card-front {
+            background-color: #ff9800; /* помаранчевий */
+            color: white;
+            text-transform: uppercase;
+        }
+        .card-back {
+            background-color: #ffe0b2; /* світло-помаранчевий */
+            color: #333;
+            transform: rotateY(180deg);
+        }
+    </style>
+</head>
+<body>
+
+<div class="card" onclick="this.classList.toggle('is-flipped');">
+    <div class="card-inner">
+        <div class="card-front">He came in late</div>
+        <div class="card-back">він прийшов пізно</div>
+    </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('is-flipped');">
+    <div class="card-inner">
+        <div class="card-front">I stopped that from happening at the last second</div>
+        <div class="card-back">Я не допустив цього в останню секунду</div>
+    </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('is-flipped');">
+    <div class="card-inner">
+        <div class="card-front">As soon as I step in the room</div>
+        <div class="card-back">як тільки я заходжу в кімнату</div>
+    </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('is-flipped');">
+    <div class="card-inner">
+        <div class="card-front">I guess</div>
+        <div class="card-back">я гадаю</div>
+    </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('is-flipped');">
+    <div class="card-inner">
+        <div class="card-front">I don't know what is up with girls these days</div>
+        <div class="card-back">Я не знаю, що трапилося з дівчатами цими днями</div>
+    </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('is-flipped');">
+    <div class="card-inner">
+        <div class="card-front">It used to be</div>
+        <div class="card-back">раніше це було</div>
+    </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('is-flipped');">
+    <div class="card-inner">
+        <div class="card-front">Elementary school</div>
+        <div class="card-back">молодша школа</div>
+    </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('is-flipped');">
+    <div class="card-inner">
+        <div class="card-front">Nowadays</div>
+        <div class="card-back">у наші дні</div>
+    </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('is-flipped');">
+    <div class="card-inner">
+        <div class="card-front">It's more complicated</div>
+        <div class="card-back">це набагато складніше</div>
+    </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('is-flipped');">
+    <div class="card-inner">
+        <div class="card-front">Scratch your head</div>
+        <div class="card-back">чухати голову</div>
+    </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('is-flipped');">
+    <div class="card-inner">
+        <div class="card-front">I have always been into girls</div>
+        <div class="card-back">мені завжди подобалися дівчата</div>
+    </div>
+</div>
+
+<div class="card" onclick="this.classList.toggle('is-flipped');">
+    <div class="card-inner">
+        <div class="card-front">He is getting his braces next week</div>
+        <div class="card-back">він надягає брекети наступного тижня</div>
+    </div>
+</div>
+
+</body>
+</html>
